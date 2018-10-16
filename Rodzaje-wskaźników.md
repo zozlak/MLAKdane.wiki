@@ -21,66 +21,74 @@ Niestety w przyczyn historycznych istnieją zmienne wymykające się opisanej ko
 
 ### 1. człon - rodzaj zmiennej
 
-NM	 | liczba miesięcy
-PM	 | procent miesięcy
-SZ	 | suma zarobków
-EZ	 | średnie zarobki
-TP	 | liczba miesięcy do uzyskania pierwszej pracy
-UP	 | liczba utrat pracy
-IF	 | należenie do pewnej podzbiorowości, np. IF_E – czy pracował na etacie, IF_ST czy był studentem
-NP	 | liczba pracodawców
-NPN	 | liczba nowych pracodawców
-EP	 | średnia liczba pracodawców
-PP	 | procent pracodawców
-EPM	 | średnia liczba pracodawco-miesięcy
-ENPN | średnia liczba nowych pracodawców (w przeliczeniu na 12 miesięcy)
-ENUP | średnia liczba utrat pracy (w przeliczeniu na 12 miesięcy)
+człon | opis
+------|-------
+NM	  | liczba miesięcy
+PM	  | procent miesięcy
+SZ	  | suma zarobków
+EZ	  | średnie zarobki
+TP	  | liczba miesięcy do uzyskania pierwszej pracy
+UP	  | liczba utrat pracy
+IF	  | należenie do pewnej podzbiorowości, np. IF_E – czy pracował na etacie, IF_ST czy był studentem
+NP	  | liczba pracodawców
+NPN	  | liczba nowych pracodawców
+EP	  | średnia liczba pracodawców
+PP	  | procent pracodawców
+EPM	  | średnia liczba pracodawco-miesięcy
+ENPN  | średnia liczba nowych pracodawców (w przeliczeniu na 12 miesięcy)
+ENUP  | średnia liczba utrat pracy (w przeliczeniu na 12 miesięcy)
 
 ### 2. człon - sytuacja na rynku pracy
 
-E	   | etat
-S	   | samoz
-N	   | netat
-P	   | etat/netat/samoz
-Z	   | etat/netat
-ES	 | etat/samoz
-BD	 | brak danych ZUS
-D	   | opieka nad dzieckiem
-M	   | mundurowy
-J	   | sędzia, itp.
-B	   | bezrobocie wliczając brak danych ZUS
-B2	 | bezrobocie pomijając braki danych ZUS
-I	   | inny tytuł ubezpieczenia ZUS
-II	 | wyłącznie składnik z tytułu „inne”
-BP	 | bez etat/netat/samoz
-BE	 | bez etatu
-ST	 | student
-X	   | dowolna
-ZN	 | etat/netat w nauce
-EN	 | etat w nauce
-ZNPN | etat/netat jednocześnie w nauce i poza nauką
-ZPN	 | etat/netat poza nauką
-PND	 | etat/netat/samoz i brak opieki nad dzieckiem
-ZND	 | etat/netat i brak opieki nad dzieckiem
-END	 | etat i brak opieki nad dzieckiem
-NND	 | netat i brak opieki nad dzieckiem
+człon | opis
+------|-------
+E	    | etat
+S	    | samoz
+N	    | netat
+P	    | etat/netat/samoz
+Z	    | etat/netat
+ES	  | etat/samoz
+BD	  | brak danych ZUS
+D	    | opieka nad dzieckiem
+M	    | mundurowy
+J	    | sędzia, itp.
+B	    | bezrobocie wliczając brak danych ZUS
+B2	  | bezrobocie pomijając braki danych ZUS
+I	    | inny tytuł ubezpieczenia ZUS
+II	  | wyłącznie składnik z tytułu „inne”
+BP	  | bez etat/netat/samoz
+BE	  | bez etatu
+ST	  | student
+X	    | dowolna
+ZN	  | etat/netat w nauce
+EN	  | etat w nauce
+ZNPN  | etat/netat jednocześnie w nauce i poza nauką
+ZPN	  | etat/netat poza nauką
+PND	  | etat/netat/samoz i brak opieki nad dzieckiem
+ZND	  | etat/netat i brak opieki nad dzieckiem
+END	  | etat i brak opieki nad dzieckiem
+NND	  | netat i brak opieki nad dzieckiem
 
 ### 3. człon - studiowanie/kariera naukowa
 
-S	   | dla miesięcy, w których studiował (wszystko jedno, czy na tym samym, czy innym kierunku studiów)
-N	   | dla miesięcy, w których nie studiował na żadnym kierunku studiów
-K	   | dla miesięcy, w których studiował na danym (identyfikowanym przez ID_ZDAU) kierunku studiów – implikuje bycie stałą!
-R	   | dla miesięcy przed rozpoczęciem danego (identyfikowanego przez ID_ZDAU) kierunku studiów – implikuje bycie stałą!
-ST	 | dla miesięcy, w których studiował – implikuje bycie stałą!
-SLIC | okres ukończonych jako pierwsze studiów licencjackich
-SMGR | okres ukończonych jako pierwsze studiów magisterskich
-SDR	 | okres ukończonych jako pierwsze studiów doktoranckich
-DR	 | okres od uzyskania pierwszego tytułu doktora do uzyskania pierwszego tytułu doktora habilitowanego
-HAB	 | okres od uzyskania pierwszego tytułu doktora habilitowanego do uzyskania tytułu profesora
-PROF | okres od uzyskania tytułu profesora
+człon | opis
+------|-------
+S	    | dla miesięcy, w których studiował (wszystko jedno, czy na tym samym, czy innym kierunku studiów)
+N	    | dla miesięcy, w których nie studiował na żadnym kierunku studiów
+K	    | dla miesięcy, w których studiował na danym (identyfikowanym przez ID_ZDAU) kierunku studiów – implikuje bycie stałą!
+R	    | dla miesięcy przed rozpoczęciem danego (identyfikowanego przez ID_ZDAU) kierunku studiów – implikuje bycie stałą!
+ST	  | dla miesięcy, w których studiował – implikuje bycie stałą!
+SLIC  | okres ukończonych jako pierwsze studiów licencjackich
+SMGR  | okres ukończonych jako pierwsze studiów magisterskich
+SDR	  | okres ukończonych jako pierwsze studiów doktoranckich
+DR	  | okres od uzyskania pierwszego tytułu doktora do uzyskania pierwszego tytułu doktora habilitowanego
+HAB	  | okres od uzyskania pierwszego tytułu doktora habilitowanego do uzyskania tytułu profesora
+PROF  | okres od uzyskania tytułu profesora
 
 ### 4. człon - okienko czasu
 
+ człon | opis
+-------|-------
 Mx	   | x-ty rok przed uzyskaniu dyplomu
 Px	   | x-ty rok po uzyskaniem dyplomu
 *brak* | okres od 1 miesiąca po uzyskaniu dyplomu do końca badanego okresu lub stała
