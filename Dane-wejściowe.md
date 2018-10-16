@@ -33,4 +33,4 @@ Poziom agregacji *zbiorów OPI* jak do tej pory w każdym roku badania ulegał z
 
 * *Zbiory ZUS* - skrajnie stabilny - zakres danych regulowany ustawą.
 * *Zbiory pomocnicze* - stabilny.
-* *Zbiory OPI* - niestabilny.
+* *Zbiory OPI* - niestabilny. 
