@@ -1,1 +1,1 @@
-![przepływ danych](/data_flow.svg)
+![przepływ danych](data_flow.svg)
