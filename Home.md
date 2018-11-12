@@ -12,7 +12,7 @@ W ogólnym zarysie przygotowanie danych składa się z następujących kroków:
     * **Aktualna lista wyliczanych wskaźników** wraz ze wskazaniem funkcji, w której są wyliczane, znajduje się w arkuszu kalkulacyjnym w pliku **[vignettes/definicje_zmiennych.xlsx](https://github.com/zozlak/MLAKdane/blob/master/vignettes/definicje_zmiennych.xlsx?raw=true)**
 * Połączenia wyliczonych wskaźników w kilka zbiorów danych ze względu na poziom agregacji (wskaźniki zagregowane do poziomu *absolwenta kierunku studiów* oddzielnie od wskaźników wyliczonych na poziomie agregacji *absolwent kierunku studiów w danym miesiącu kalendarzowym*) i ich eksportu do plików wynikowych.
 
-**Dokładny przepływ danych** między funkcjami pakietu opisany został ![na diagramie](data_flow.png).
+**Dokładny przepływ danych** między funkcjami pakietu opisany został ![na diagramie](data_flow.svg).
 
 ## Technologia
 
