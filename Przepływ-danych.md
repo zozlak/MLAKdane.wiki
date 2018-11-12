@@ -1,0 +1,1 @@
+![przepływ danych](/data_flow.svg)
