@@ -13,6 +13,9 @@ W ogólnym zarysie przygotowanie danych składa się z następujących kroków:
 * Połączenia wyliczonych wskaźników w kilka zbiorów danych ze względu na poziom agregacji i ich eksportu do plików wynikowych - patrz [dane wyjściowe](https://github.com/zozlak/MLAKdane/wiki/Dane-wyjściowe).
 
 **Dokładny przepływ danych opisany został na stronie [przepływ danych](https://github.com/zozlak/MLAKdane/wiki/Przepływ-danych).**
+
+**Sekwencję wywołan funkcji pakieru MLAKdane prowadzącą do wygenerowania danych używanych w raportach ELA zawiera plik [Generowanie_danych.R](https://github.com/zozlak/MLAKdane/blob/master/vignettes/Generowanie_danych.R)**
+
 ## Technologia
 
 Pakiet *MLAKdane* napisany jest w [R](https://www.r-project.org/), jako backend obliczeniowy wykorzystywany jest jednak [Spark](https://spark.apache.org/).
