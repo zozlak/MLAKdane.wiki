@@ -9,7 +9,7 @@ Pakiet *MLAKdane* przygotowuje dane wykorzystywane do generowania raportów ELA 
 
 W ogólnym zarysie przygotowanie danych składa się z następujących kroków:
 
-* [Wyczyszczenia](https://github.com/zozlak/MLAKdane/wiki/Złączenie-danych) [czyszczenie danych](https://github.com/zozlak/MLAKdane/wiki/Dane-wejściowe).
+* [Wyczyszczenia](https://github.com/zozlak/MLAKdane/wiki/Czyszczenie-danych) [czyszczenie danych](https://github.com/zozlak/MLAKdane/wiki/Dane-wejściowe).
 * [Złączenia danych wejściowych](https://github.com/zozlak/MLAKdane/wiki/Złączenie-danych) w zdenormalizowany zbiór na poziomie jednostkowym (*tytuł ubezpieczenia ZUS od danego płatnika składek w danym miesiącu kalendarzowym dla absolwenta danego kierunku studiów*).
 * [Agregowania zbioru danych jednostkowych](https://github.com/zozlak/MLAKdane/wiki/Kroki-agregacji) (np. do poziomu *absolwent danego kierunku studiów w danym miesiącu kalendarzowym* albo *absolwent danego kierunku studiów w pierwszym roku po uzyskaniu dyplomu*, itd.) połączonego z wyliczaniem wskaźników właściwych dla danego poziomu agregacji - patrz [rodzaje wyliczanych wskaźników](https://github.com/zozlak/MLAKdane/wiki/Rodzaje-wskaźników).
 * Połączenia wyliczonych wskaźników w kilka zbiorów danych ze względu na poziom agregacji i ich eksportu do plików wynikowych - patrz [dane wyjściowe](https://github.com/zozlak/MLAKdane/wiki/Dane-wyjściowe).
