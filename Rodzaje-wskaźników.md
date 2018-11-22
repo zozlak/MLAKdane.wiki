@@ -8,6 +8,7 @@ Zmienne generowane przez pakiet *MLAKdane* podzielić można na kilka głównych
 * **Stałe** - zmienne na poziomie agregacji *absolwent kierunku studiów* (takim samym, jak zbiór *ZDAU*), których definicja dokładnie określa okres, do jakiego odnosi się wskaźnik (np. *ile miesięcy upłynęło do uzyskania pracy na etat*).
     * Sposób ich wyliczania został dokładniej opisany na stronie [stałe](https://github.com/zozlak/MLAKdane/wiki/Stałe)
 * **Miesięczne** - zmienne wyliczane na poziomie agregacji *absolwent kierunku studiów w danym miesiącu kalendarzowym*. Wartości tych zmiennych odpowiadające poszczególnym miesiącom zapisywane są w wierszach (w tzw. *postaci długiej*).
+    * Z technicznego punktu widzenia jest to szczególna postać *zmiennych okienkowych* - patrz [kroki agregacji](https://github.com/zozlak/MLAKdane/wiki/Kroki-agregacji)
 
 Dokładny wykaz zmiennych wraz ze wskazaniem, która funkcja pakietu *MLAKdane* odpowiedzialna jest za ich wyliczenie znajduje się w [pliku definicji zmiennych](https://github.com/zozlak/MLAKdane/blob/master/vignettes/definicje_zmiennych.xlsx) przechowywanym w repozytorium git pakietu *MLAKdane*.
 
