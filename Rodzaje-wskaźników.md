@@ -5,7 +5,7 @@ Zmienne generowane przez pakiet *MLAKdane* podzielić można na kilka głównych
 * Zmienne kopiowane ze zbioru *ZDAU* (patrz [dane wejściowe](https://github.com/zozlak/MLAKdane/wiki/Dane-wejściowe)).
 * **Wskaźniki okienkowe** - Wskaźniki wyliczane na poziomie agregacji *absolwent kierunku studiów* (takim samym, jak zbiór *ZDAU*) dla zadanych *okienek czasu* (np. *średnie zarobki w N-tym roku po uzyskaniu dyplomu*). Wartości zmiennych dla poszczególnych *okienek czasu* zapisywane są w kolumnach (w tzw. *postaci szerokiej*).
     * Proces ich wyliczania został dokładniej opisany na stronie [kroki agregacji](https://github.com/zozlak/MLAKdane/wiki/Kroki-agregacji)
-* **Stałe** - wskaźniki na poziomie agregacji *absolwent kierunku studiów* (takim samym, jak zbiór *ZDAU*), których definicja dokładnie określa okres, do jakiego odnosi się wskaźnik (np. *ile miesięcy upłynęło do uzyskania pracy na etat*).
+* **Wskaźniki stałe** - wskaźniki na poziomie agregacji *absolwent kierunku studiów* (takim samym, jak zbiór *ZDAU*), których definicja dokładnie określa okres, do jakiego odnosi się wskaźnik (np. *ile miesięcy upłynęło do uzyskania pracy na etat*).
     * Sposób ich wyliczania został dokładniej opisany na stronie [stałe](https://github.com/zozlak/MLAKdane/wiki/Stałe)
 * **Wskaźniki miesięczne** - wskaźniki wyliczane na poziomie agregacji *absolwent kierunku studiów w danym miesiącu kalendarzowym*. Wartości tych zmiennych odpowiadające poszczególnym miesiącom zapisywane są w wierszach (w tzw. *postaci długiej*).
     * Z technicznego punktu widzenia jest to szczególna postać *wskaźników okienkowych* - patrz [kroki agregacji](https://github.com/zozlak/MLAKdane/wiki/Kroki-agregacji)
