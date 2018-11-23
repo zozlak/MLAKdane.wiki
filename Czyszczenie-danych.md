@@ -1,3 +1,5 @@
+Czyszczenie danych realizowane jest przez funkcje `przygotuj_*()`.
+
 Czyszczenie danych obejmuje:
 
 * Standaryzację nazw zmiennych (w szczególności zawierających identyfikatory, na podstawie których następują złączanie danych z różnych zbiorów).
@@ -15,3 +17,4 @@ Dodatkowo w wypadku:
     * Wszystkie zbiory wejściowe ZUS (patrz [dane wejściowe](https://github.com/zozlak/MLAKdane/wiki/Dane-wej%C5%9Bciowe)) są łączone w jeden zbiór poprzez proste złączenie po wartościach wspólnych zmiennych.
     * W wypadku istnienia więcej niż jednego adresu zamieszkania dla danego rekordu opisującego składkę (wyznaczanego przez rekordy zbioru [ZDU3](https://github.com/zozlak/MLAKdane/wiki/Dane-wej%C5%9Bciowe)) arbitralnie wybierany jest jeden adres. Aby zapewnić powtarzalność wyników (w szczególności niezależność wyniku od posortowania zbioru danych wejściowych) jako metodę arbitrażu wybrano *kod pocztowy o najmniejszej wartości*, w oczywisty sposób jest to jednak zasada techniczna (zapewnia stabilne wyjście), a nie metodologiczna (nie ma podstaw by sądzić, że to właśnie ten adres jest właściwy).
         * Przyczyną występowanie tego typu problemów jest konstrukcja zbioru [ZDU2](https://github.com/zozlak/MLAKdane/wiki/Dane-wej%C5%9Bciowe) (wywodząca się zapewne ze struktur danych systemów informatycznych ZUS), w której zamieszkanie opisywane jest rekordami `id_osoby, data_od, data_do, miejsce_zamieszkania`. Struktura taka nie zapewnia możliwości łatwej weryfikacji, czy rekordy opisujące tą samą osobę nie są ze sobą sprzeczne (np. `osoba 1, 2014-01, 2014-06, kod pocztowy 00-367` oraz `osoba 1, 2014-04, 2014-10, kod pocztowy 02-132`) i w rzeczy samej konflikty takie, w niewielkim nasileniu, występują.
+    * Istniejące w danych ZUS kody pocztowe weryfikowane są względem bazy znanych kodów pocztowych.
