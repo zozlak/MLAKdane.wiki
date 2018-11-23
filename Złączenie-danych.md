@@ -1,0 +1,5 @@
+Na etapie złączania danych zbiory wejściowe](https://github.com/zozlak/MLAKdane/wiki/Dane-wej%C5%9Bciowe) wyszyszczone za pomocą funkcji `przygotuj_zus()`, `przygotuj_pna_powiaty()` oraz `przygotuj_zdau()` złączane są w zbiór danych jednostkowych na poziomie agregacji *tytuł składki od danego pracodawcy w danym miesiącu dla absolwenta danego kierunku studiów*.
+
+W wypadku, jeśli w danym miesiącu należącym do okresu obejmowanego eksportem danych z ZUS (np. dla eksportu danych z ZUS wg stanu na wrzesień 2017 okres od stycznia 2014 do września 2017) nie odnotowano dla absolwenta danego kierunku studiów żadnej składki ZUS, wtedy do zbioru dołączany jest rekord wskazujacy na ten brak (tak by dla każdej kombinacji absolwenta kierunku studiów i miesiąca w okresie objętym eksportem ZUS istniał w połączonym zbiorze co najmniej jeden rekord).
+
+Wynikowy zbiór danych używany jest do wykonania wstępnej [agregacji danych](https://github.com/zozlak/MLAKdane/wiki/Kroki-agregacji) oraz przy wyliczaniu większości [stałych](https://github.com/zozlak/MLAKdane/wiki/Sta%C5%82e).
